@@ -45,7 +45,7 @@ Open to **AI/ML internships** and research work.
 - **Zephyr RTOS:** 2 merged fixes ([#123434](https://github.com/zephyrproject-rtos/zephyr/pull/123434), [#123198](https://github.com/zephyrproject-rtos/zephyr/pull/123198))
 - **Lean riemann-hypothesis:** 7 merged PRs on proofs and CI caching
 - **AnyPS5:** merged test fix ([#23745](https://github.com/boykopovar/AnyPS5/pull/23745)); I test its PRs on Intel ANV and an RTX 3050
-- **Omarchy:** 8 open PRs, incl. Dell G15 touchpad binding at boot ([#17323](https://github.com/omacom/omarchy/pull/17323)) and an OMARCHY_PATH check before updates ([#19389](https://github.com/omacom/omarchy/pull/19389))
+- **Omarchy:** 10 open PRs, incl. Dell G15 touchpad binding at boot ([#17323](https://github.com/omacom/omarchy/pull/17323)) and an OMARCHY_PATH check before updates ([#19389](https://github.com/omacom/omarchy/pull/19389))
 - **gpu-unlock:** open PR adding the RTX 3050 6GB laptop ([#327](https://github.com/Zagitta/gpu-unlock/pull/327))
 
 🎨 Omarchy themes I made: [Sadie My Love](https://github.com/Jitheswar/sadie-my-love) · [Chrysos Heirs](https://github.com/Jitheswar/chrysos-heirs)

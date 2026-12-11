@@ -1,39 +1,35 @@
 # Jitheswar
 
-B.Tech CSE at KL University Hyderabad, class of 2028. I work on ML and systems, and I like results that someone else can check. Open to internships and research work.
+B.Tech CSE at KL University Hyderabad, class of 2028. I work on ML and systems, and I like results that someone else can check. Open to AI/ML internships and research work.
 
 [Portfolio](https://jitheswar.github.io) · [Email](mailto:jitheswaredu@gmail.com) · [LinkedIn](https://linkedin.com/in/jitheswar) · [LeetCode](https://leetcode.com/u/Jitheswar/)
 
-## Work
+## Now
 
-| | Project | What it is |
-|---|---|---|
-| 01 | **[JithuBrowser](https://github.com/Jitheswar/JithuBrowser)** | A privacy-focused browser built on official Chromium. 23 patches; it passes all 35 tests of its privacy suite on Linux, where stock Chrome fails 31. |
-| 02 | **[Craftie](https://github.com/Jitheswar/craftie)** | An AI coworker for Minecraft. It joins your world as a second player, takes requests in chat and works out every step itself. |
-| 03 | **[NexCC](https://github.com/Jitheswar/nexcc)** | An optimizing compiler for a C subset where every stage is visible, from automata through SSA to RISC-V, with a VM that steps backwards. Built with a teammate. |
-| 04 | **[Diabetic retinopathy screening](https://github.com/Jitheswar/sih26038)** | Screening for rural India (SIH 2026) that checks its own explanations against lesion evidence and sends unclear cases to a person. Validation sensitivity 0.982, specificity 0.917. |
-| 05 | **[Agent spend policy engine](https://github.com/Jitheswar/agent-spend-policy-engine)** | Decides whether an AI agent may spend money before it pays. Real payments on Algorand testnet, with an audit log anyone can verify. |
-| 06 | **[Ayur-Ai](https://github.com/Jitheswar/Ayur-Ai)** | Identifies Ayurvedic leaves from a photo and looks up their uses. Fully offline, no LLM. 98.6% cross-validated accuracy. |
+- **[VIspot](https://github.com/Jitheswar/VIspot)**: runs an Xbox Series (GDK) game natively on Linux with no CPU emulation. Its own Xbox system libraries, D3D12 to Vulkan, and an RDNA2 to SPIR-V shader translator. It reaches the first story cutscene on an RTX 3050 laptop.
+- **[Agora](https://github.com/Jitheswar/agora)**: anonymous, censorship-resistant Reddit-style communities in Rust, on Nostr and Tor. v0.3.0, with signed Linux builds.
 
-**Also built**
+## ML
 
-- **[RSNA knee MRI](https://github.com/Jitheswar/RSNA)**: our team's entry for the RSNA 2026 Kaggle competition. 12 findings, 4,407 studies, only 58 reference labels. Public leaderboard AUC 0.958, blended with two credited public pipelines.
-- **[onepass-zsc](https://github.com/Jitheswar/onepass-zsc)**: zero-shot text classification that scores every label in one forward pass, with calibrated probabilities. 0.682 mean accuracy on 13 unseen datasets, against 0.660 for the same backbone run once per label. Team project.
-- **[AIDevOps](https://github.com/Jitheswar/aidevops)**: ranks vulnerabilities in a live Kubernetes cluster by how exposed each workload really is. Team project.
+- **[RSNA knee MRI](https://github.com/Jitheswar/RSNA)**: Kaggle silver medal in RSNA 2026 Knee Abnormality Detection, rank 245 of 6,299. 12 findings from 4,407 studies, with only 58 reference labels.
+- **[Diabetic retinopathy screening](https://github.com/Jitheswar/sih26038)**: SIH 2026. It checks its own explanations against lesion evidence and sends unclear cases to a person. Sensitivity 0.982, specificity 0.917.
+- **[onepass-zsc](https://github.com/Jitheswar/onepass-zsc)**: zero-shot classification that scores every label in one forward pass. 0.682 mean accuracy on 13 unseen datasets, against 0.660 for one pass per label.
+- **[Ayur-Ai](https://github.com/Jitheswar/Ayur-Ai)**: offline Ayurvedic leaf classifier, 98.6% cross-validated accuracy.
+
+## Systems
+
+- **[NexCC](https://github.com/Jitheswar/nexcc)**: optimizing C-subset compiler from automata through SSA to RISC-V, with a VM that steps backwards.
+- **[JithuBrowser](https://github.com/Jitheswar/JithuBrowser)**: privacy browser on official Chromium, 23 patches.
+- **[Craftie](https://github.com/Jitheswar/craftie)**: an AI coworker that plays Minecraft with you.
 
 ## Open source
 
-- **Zephyr RTOS**: two merged fixes, in the DNS resolver ([#123434](https://github.com/zephyrproject-rtos/zephyr/pull/123434)) and the CMake stack-protector setup ([#123198](https://github.com/zephyrproject-rtos/zephyr/pull/123198)).
-- **Omarchy**: three open PRs: Bend as a development environment ([#19250](https://github.com/omacom/omarchy/pull/19250)), the Dell G15 touchpad binding at boot ([#17323](https://github.com/omacom/omarchy/pull/17323)), and shell tests that ran the installed commands instead of the checkout's ([#17324](https://github.com/omacom/omarchy/pull/17324)).
-- **gpu-unlock**: open PR adding the laptop RTX 3050 6GB ([#327](https://github.com/Zagitta/gpu-unlock/pull/327)).
+- **Zephyr RTOS**: two merged fixes ([#123434](https://github.com/zephyrproject-rtos/zephyr/pull/123434), [#123198](https://github.com/zephyrproject-rtos/zephyr/pull/123198)).
+- **Lean riemann-hypothesis**: 7 merged PRs on proofs and CI caching.
+- **AnyPS5**: merged test fix ([#23745](https://github.com/boykopovar/AnyPS5/pull/23745)). I also test its PRs on Intel ANV and an RTX 3050.
+- **Omarchy**: 8 open PRs, including the Dell G15 touchpad binding at boot ([#17323](https://github.com/omacom/omarchy/pull/17323)) and an OMARCHY_PATH check before updates ([#19389](https://github.com/omacom/omarchy/pull/19389)).
+- **gpu-unlock**: open PR adding the RTX 3050 6GB laptop ([#327](https://github.com/Zagitta/gpu-unlock/pull/327)).
 
-## On my own machine
+Themes I made for Omarchy: [Sadie My Love](https://github.com/Jitheswar/sadie-my-love) and [Chrysos Heirs](https://github.com/Jitheswar/chrysos-heirs).
 
-Two themes I made for Omarchy, the Linux setup I use every day:
-
-- **[Sadie My Love](https://github.com/Jitheswar/sadie-my-love)**: a copper and oxblood palette that follows the wallpaper.
-- **[Chrysos Heirs](https://github.com/Jitheswar/chrysos-heirs)**: a Honkai: Star Rail theme with fourteen palettes, one per heir. Change the wallpaper and the terminal, borders, bar and lock screen follow it.
-
-## How I work
-
-I'd rather publish a failed result than a number nobody can reproduce. My projects keep a written record of what was tried and dropped, not just what shipped. [`Ayur-Ai/experiments/journal.md`](https://github.com/Jitheswar/Ayur-Ai/blob/main/experiments/journal.md) logs all 14 iterations, including the 8 it reverted or rejected, and [`sih26038`](https://github.com/Jitheswar/sih26038#where-it-stands) explains why it turned down a setting that handled more cases on its own: it sent two referable patients home.
+I'd rather publish a failed result than a number nobody can reproduce.
